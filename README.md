@@ -16,10 +16,6 @@ This was one of my earlier larger web projects. It focused on a practical studen
 - Later migration: Firebase hosting and backend services
 - Interface goal: simple lookup and sharing of college preference information
 
-## What I Learned
-
-This project helped me practice building a simple full-stack workflow around a real student use case. The migration from PHP/SQL/AJAX to Firebase also gave me experience moving an older app toward a lower-maintenance hosted setup.
-
 ## Portfolio
 
 Portfolio page: [College Choice Hub](https://wchowellarchive.web.app/Projects/CollegeChoiceHub/CollegeChoiceHub.html)
