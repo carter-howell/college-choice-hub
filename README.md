@@ -1,6 +1,6 @@
 # College Choice Hub
 
-Status: Completed web application
+Status: Archived
 
 I built College Choice Hub as a student-facing web app so students could share and look up where classmates planned to attend college. The original version used PHP, SQL, and AJAX, then I later migrated it to Firebase hosting/backend services.
 
